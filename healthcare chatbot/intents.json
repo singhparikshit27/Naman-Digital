@@ -1,0 +1,78 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hey", "Hello", "Good day", "What's up?", "How's it going?", "Is anyone there?", "Start", "Begin", "Hey there"],
+      "responses": ["Hello! I'm the Health Information Bot. How can I help you today?", "Hi there, how can I assist you with your health questions?", "Good to see you! What health topic is on your mind?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "I am leaving", "Have a Good day", "That's all for now", "Exit", "Quit", "I'm done", "talk to you later"],
+      "responses": ["Take care! Remember to consult a doctor for any serious health concerns.", "Goodbye! Stay safe and healthy.", "Farewell! Don't hesitate to ask if you have more questions in the future."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "Awesome, thanks", "Thanks for helping me", "Much appreciated", "Thank you so much", "perfect"],
+      "responses": ["You're welcome!", "Happy to help!", "My pleasure. Is there anything else I can assist with?"]
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": ["Who are you?", "What are you?", "What is your name?", "What can you do?", "How do you work?"],
+      "responses": ["I am a Health Information Bot, powered by AI. I can answer common questions about our clinic and provide general, factual information about health topics. I cannot give medical advice or diagnoses."]
+    },
+    {
+      "tag": "appointment",
+      "patterns": ["I want to book an appointment", "How do I make an appointment?", "Can I get an appointment?", "Book appointment", "Schedule a visit", "I need to see a doctor", "Can I schedule a checkup?", "Appointment booking"],
+      "responses": ["You can book an appointment by calling our reception at 1800-123-4567 during opening hours.", "To make an appointment, please call our clinic at 1800-123-4567. Our staff will be happy to assist you."]
+    },
+    {
+      "tag": "hours",
+      "patterns": ["What are your hours?", "When are you open?", "What are your clinic timings?", "Opening hours", "What time do you close?", "Are you open on weekends?", "Timings"],
+      "responses": ["Our clinic is open from 9 AM to 6 PM, Monday to Saturday. We are closed on Sundays.", "We are open Monday to Saturday, 9 AM to 6 PM."]
+    },
+    {
+      "tag": "location",
+      "patterns": ["Where are you located?", "What is your address?", "How can I get to your clinic?", "Location", "Address"],
+      "responses": ["We are located at 123 Health St, Medical Colony, Bhopal, Madhya Pradesh.", "You can find us at 123 Health St, right next to the city park in Medical Colony, Bhopal."]
+    },
+    {
+      "tag": "payments",
+      "patterns": ["Do you take insurance?", "What are the payment options?", "How much is a consultation?", "What is the fee?", "Do you accept credit cards?", "Payment options", "Cost of a visit"],
+      "responses": ["We accept most major insurance plans. For specific details, please call our reception. We also accept cash, UPI, and all major credit/debit cards.", "A standard consultation fee is ₹800. We accept cash, card, and UPI payments."]
+    },
+    {
+      "tag": "insurance",
+      "patterns": ["Is my insurance accepted?", "Which insurance providers do you work with?", "Can I use my health card?", "Insurance coverage"],
+      "responses": ["We partner with a wide range of insurance providers. The best way to confirm if your specific plan is covered is to call our reception at 1800-123-4567 with your policy details."]
+    },
+    {
+      "tag": "symptom_inquiry",
+      "patterns": ["I am having a headache", "I have a sore throat", "I'm feeling some pain", "My head hurts", "What about a cough?", "I have a fever", "Feeling unwell", "My stomach hurts", "Pain in my stomach", "I have a stomach ache", "What does a headache mean?", "What should I do for a fever?"],
+      "responses": ["I'm sorry to hear you're not feeling well. It's important to discuss any symptoms with a medical professional for an accurate diagnosis. I can share general health information if you'd like."],
+      "care": ["In general, for common ailments, it's often helpful to get plenty of rest.", "Staying hydrated by drinking water is important.", "You can monitor your temperature with a thermometer."]
+    },
+    {
+      "tag": "flu_symptoms",
+      "patterns": ["What are the symptoms of the flu?", "Tell me about flu symptoms", "How do I know if I have the flu?", "signs of influenza"],
+      "responses": ["Common symptoms of the flu include a high fever, cough, sore throat, runny or stuffy nose, body aches, and fatigue."],
+      "care": ["For flu-like symptoms, common comfort measures include getting plenty of rest and staying hydrated.", "Using a humidifier might help ease a cough or sore throat."]
+    },
+    {
+      "tag": "common_cold",
+      "patterns": ["What are symptoms of a cold?", "Do I have a cold?", "common cold", "Difference between cold and flu"],
+      "responses": ["A common cold typically involves a runny or stuffy nose, sneezing, and a sore throat, but usually not a high fever like the flu. The flu's symptoms are generally more severe and come on more suddenly."],
+      "care": ["For a cold, it's helpful to get plenty of rest, drink warm fluids like soup or tea, and consider over-the-counter saline nasal sprays."]
+    },
+    {
+      "tag": "migraine_info",
+      "patterns": ["What is a migraine?", "Tell me about migraines", "migraine information", "signs of a migraine"],
+      "responses": ["A migraine is a recurring headache that can cause severe throbbing pain, often with nausea and sensitivity to light. It's crucial to see a doctor for a proper diagnosis."],
+      "care": ["People with migraines often find relief by resting in a quiet, dark room.", "A cool compress on the forehead can sometimes help."]
+    },
+    {
+      "tag": "emergency",
+      "patterns": ["I have severe chest pain", "I think I'm having a heart attack", "I am bleeding a lot", "I can't breathe", "Help me I have an emergency", "I need help now"],
+      "responses": ["This sounds like a medical emergency. Please call emergency services at 102 or 112, or go to the nearest hospital immediately. I cannot provide medical assistance."]
+    }
+  ]
+}

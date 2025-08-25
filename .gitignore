@@ -1,0 +1,5 @@
+# Ignore all virtual environment folders in any sub-directory
+**/venv/
+
+# Ignore Python cache files
+**/__pycache__/
